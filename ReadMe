@@ -1,0 +1,38 @@
+# 🌦️ Weather App
+
+## 📌 Project Overview
+The Weather App is a simple web application developed using HTML, JavaScript, and Axios. It allows users to search for a city and view its current weather information using the OpenWeatherMap API.
+
+## ✨ Features
+- Search weather information by city name.
+- Display city name.
+- Show current temperature in Celsius.
+- Display weather conditions.
+- Simple and user-friendly interface.
+- Real-time weather data using an API.
+
+## 🛠️ Technologies Used
+- HTML5
+- JavaScript
+- Axios
+- OpenWeatherMap API
+
+## ⚙️ How It Works
+1. Enter a city name in the search box.
+2. Click the Get Weather button.
+3. The application sends a request to the OpenWeatherMap API.
+4. Weather details are displayed on the screen.
+
+## 🚀 How to Run the Project
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## 🌐 Live Demo
+[View Weather App](ADD_YOUR_VERCEL_LINK_HERE)
+
+## 👩‍💻 Author
+Arepalli Venkata Lakshmi Prathyusha
+
+## 📄 License
+This project is created for learning and educational purposes.
